@@ -3,9 +3,7 @@
 A beautiful collection of AI image prompts built with pure HTML, CSS, and JavaScript.
 
 ## 🚀 Live Demo
-```bash
 [promptcollection.netlify.app](https://promptcollection.netlify.app/)
-```
 
 ## 📁 Your Exact Project Structure
 ```bash
