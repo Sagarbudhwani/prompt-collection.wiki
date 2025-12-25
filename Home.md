@@ -1,47 +1,24 @@
-# 🎨 PromptCollection Wiki
+# Welcome to the PromptCollection Wiki! 🎨
 
-A beautiful collection of AI image prompts built with pure HTML, CSS, and JavaScript.
+**PromptCollection V2** is a complete rewrite of the original project, now powered by **React, Vite, and Tailwind CSS**. It is designed to be faster, mobile-friendly, and easier to contribute to.
 
-## 🚀 Live Demo
-[promptcollection.netlify.app](https://promptcollection.netlify.app/)
+## 🚀 What's New in V2?
 
-## 📁 Your Exact Project Structure
-```bash
-PromptCollection/
-├── Images/                          # Your 3 example images
-│   ├── Surreal_paper_portrait.png
-│   ├── Classic_portrait_photography.png  
-│   └── Power_suit_portrait.png
-├── .github/                        # Issue templates
-│   └── ISSUE_TEMPLATE/            
-│       ├── bug-report.md
-│       ├── feature-request.md
-│       └── prompt-submission.md   
-├── index.html                      # Main app (128 lines)
-├── styles.css                      # Styling (500+ lines)
-├── script.js                       # Logic (250+ lines)
-├── data.json                       # Your 3 prompts
-├── README.md                       # Documentation
-├── CONTRIBUTING.md                 # Contribution guidelines
-├── SECURITY.md                     # Security policy
-└── LICENSE                         # MIT License
-```
+| Feature | V1 (HTML/CSS) | V2 (React) |
+| :--- | :--- | :--- |
+| **Tech Stack** | Vanilla JS | React + Vite |
+| **Performance** | Standard | Instant Loading |
+| **Mobile UX** | Basic Responsive | Native App-like Feel |
+| **Sharing** | Copy Text Only | **Image Card Generator** |
+| **Admin** | Manual JSON Edit | **Visual Admin Tool** |
 
-## ✨ Features
-- **3 curated prompts** with example images
-- **Smart search** across titles and content
-- **Gemini Nano Banana** filtering
-- **One-click copy** to clipboard
-- **Dark/light theme** toggle
-- **Fully responsive** design
+## 📚 Documentation Sections
+
+* **[Installation Guide](Installation)** - How to run the app on your computer.
+* **[Developer Guide](Developer-Guide)** - Understanding the architecture and components.
+* **[Customization](Customization)** - How to change colors, fonts, and logic.
 
 ## 🔗 Quick Links
-- [Add More Prompts](Adding-Prompts)
-- [Customize Styles](Customization)
-- [Technical Details](Technical-Details)
-- [FAQ](FAQ)
-
-## 📖 Documentation
-- **Contribution Guide**: See the CONTRIBUTING.md file in the main repository
-- **Issue Templates**: Available in the .github/ISSUE_TEMPLATE/ folder
-- **Security Policy**: See the SECURITY.md file in the main repository
+* [Live Demo](https://promptcollection.netlify.app/)
+* [Report a Bug](../../issues)
+* [Request a Feature](../../issues)
